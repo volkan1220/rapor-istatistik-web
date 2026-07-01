@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="İstatistik ve veri analizi hizmetleri için iletişime geçin.">
+  <title>İletişim | Rapor İstatistik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">Rİ</span><span>Rapor İstatistik<small>İstatistik & Veri Analizi</small></span></a>
+    <button class="menu-button" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+    <nav><a href="index.html">Ana Sayfa</a><a href="index.html#hakkimda">Hakkımda</a><a href="hizmetler.html">Hizmetler</a><a href="blog.html">Blog</a><a class="nav-cta active" href="iletisim.html">İletişime Geç</a></nav>
+  </header>
+  <main class="contact-page">
+    <section class="contact-intro">
+      <div><span class="eyebrow">BİRLİKTE ÇALIŞALIM</span><h1>Bizimle İletişime Geçin</h1><p>Araştırmanız hakkında birkaç bilgi paylaşın. Mesajınız e-posta uygulamanızda hazır olarak açılacaktır.</p></div>
+      <a class="email-card" href="mailto:raporistatistik@gmail.com"><span>✉</span><div><small>E-POSTA</small><strong>raporistatistik@gmail.com</strong></div></a>
+    </section>
+    <section class="contact-form-wrap">
+      <form class="contact-form" id="contact-form">
+        <div class="form-field"><label for="full-name">Adı Soyadı <b>*</b></label><input id="full-name" name="fullName" type="text" placeholder="Adı Soyadı" autocomplete="name" required></div>
+        <div class="form-field"><label for="email">E-Posta <b>*</b></label><input id="email" name="email" type="email" placeholder="ornek@eposta.com" autocomplete="email" required></div>
+        <div class="form-field"><label for="phone">Telefon</label><input id="phone" name="phone" type="tel" placeholder="05xx xxx xx xx" autocomplete="tel"></div>
+        <div class="form-field"><label for="service">Hangi konuda destek istiyorsunuz? <b>*</b></label><select id="service" name="service" required><option value="" selected disabled>Hizmet seçiniz</option><option>SPSS Analizi</option><option>Tez Analizi</option><option>Veri Görselleştirme</option><option>Tez Düzenleme</option><option>Diğer</option></select></div>
+        <div class="form-field full"><label for="message">Mesaj <b>*</b></label><textarea id="message" name="message" placeholder="Araştırmanız, veri setiniz ve ihtiyaç duyduğunuz destek hakkında kısaca bilgi verin." required></textarea></div>
+        <div class="form-bottom"><p><span>✓</span> Bilgileriniz yalnızca talebinize dönüş yapmak amacıyla kullanılır.</p><button class="form-submit" type="submit">Mesajı Gönder <span>→</span></button></div>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand" href="index.html"><span class="brand-mark">Rİ</span><span>Rapor İstatistik<small>İstatistik & Veri Analizi</small></span></a><p>Akademik verilerinizi anlamlı sonuçlara dönüştürün.</p><div><a href="hizmetler.html">Hizmetler</a><a href="blog.html">Blog</a><a href="iletisim.html">İletişim</a></div><small>© 2026 Rapor İstatistik. Tüm hakları saklıdır.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>

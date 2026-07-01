@@ -1,0 +1,7 @@
+const menuButton=document.querySelector('.menu-button');
+const nav=document.querySelector('.site-header nav');
+if(menuButton&&nav){menuButton.addEventListener('click',()=>{const isOpen=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(isOpen));menuButton.textContent=isOpen?'×':'☰'});nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='☰'}))}
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.style.opacity='1';entry.target.style.transform='translateY(0)';observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.service-grid article,.detail-list article,.post-card').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(18px)';el.style.transition='opacity .5s ease, transform .5s ease';observer.observe(el)});
+const contactForm=document.querySelector('#contact-form');
+if(contactForm){contactForm.addEventListener('submit',event=>{event.preventDefault();if(!contactForm.reportValidity())return;const data=new FormData(contactForm);const subject=`Web Sitesi Talebi — ${data.get('service')}`;const body=`Ad Soyad: ${data.get('fullName')}\nE-posta: ${data.get('email')}\nTelefon: ${data.get('phone')||'Belirtilmedi'}\nHizmet: ${data.get('service')}\n\nMesaj:\n${data.get('message')}`;window.location.href=`mailto:raporistatistik@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`})}
